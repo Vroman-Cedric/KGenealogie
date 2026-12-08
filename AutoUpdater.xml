@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
   <version>2.26.13</version>
-  <url>https://raw.githubusercontent.com/Vroman-Cedric/KGenealogie/main/KGenealogieSetup.exe</url>
+  <url>https://github.com/Vroman-Cedric/KGenealogie/releases/latest/download/KGenealogieSetup.exe</url>
   <mandatory>false</mandatory>
 </item>
 
