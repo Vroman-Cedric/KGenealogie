@@ -141,6 +141,7 @@ Ce projet est personnel et à usage privé. Tous droits réservés.
 - Microsoft Visual Studio et WebView2
 - AutoUpdater.NET pour la gestion des mises à jour
 - InnoSetup pour l'installation Windows
-- Leaflet.js pour les cartes interactives
+- OpenStreetMap pour les cartes
+- Leaflet.js pour la gestion des cartes 
 - Chart.js pour les visualisations graphiques
 - jsTree.js pour les arbres hiérarchiques
