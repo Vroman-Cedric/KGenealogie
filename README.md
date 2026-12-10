@@ -101,7 +101,7 @@ KGénéalogie est un logiciel que j'ai développé pour gérer, consulter et exp
 
 ## ✨ Contacte
 
-Pour tous remarque, bug, idée d'améloiration :  KGenealogieSoft@gmail.com
+Pour tous remarque, bug, idée d'améloiration :   KGenealogieSoft@gmail.com
 
 
 ## ⚙️ Installation
